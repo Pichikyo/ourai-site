@@ -285,9 +285,9 @@
   <div class="wrap">
     <h2>お知らせ</h2>
     <!-- NEWS-SYNC:START (この間はourai_sync.pyが生成。手で編集しない) -->
-    <div class="news-item" id="N035"><time>2026.07</time><span class="chip">TOPICS</span><span>コーポレートサイトをリニューアルしました</span></div>
-    <div class="news-item" id="N034"><time>2026.01</time><span class="chip">TOPICS</span><span>「TOKYO DIGICONX」出展（あしびかんぱにーと共同）</span></div>
-    <div class="news-item" id="N033"><time>2025.12</time><span class="chip">TOPICS</span><span>公式カンファレンス「VRChat Japan Business Experience 2025」アドバイザー参画</span></div>
+    <div class="news-item" id="N067"><time>2026.11</time><span class="chip">WORKS</span><span>メタスカ「DOBUITA PUMPKIN LIVE HOUSE」お披露目ライブ 企画・実施</span></div>
+    <div class="news-item" id="N066"><time>2026.10</time><span class="chip">WORKS</span><span>メタバースヨコスカ「DOBUITA PUMPKIN LIVE HOUSE」企画・制作</span></div>
+    <div class="news-item" id="N065"><time>2026.09</time><span class="chip">WORKS</span><span>大丸松坂屋百貨店 VRChat向けドレス「Lady Soirée Style」制作</span></div>
     <!-- NEWS-SYNC:END -->
     <div style="text-align:right;margin-top:24px">
       <a class="btn" href="news.html">一覧を見る <span class="circle" style="width:44px;height:44px;font-size:15px">→</span></a>
@@ -335,7 +335,6 @@
   if(!track) return;
   const slides = Array.from(track.children);
   const dotsWrap = document.getElementById('kvDots');
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let i = 0, timer = null;
   slides.forEach(function(_, idx){
     const b = document.createElement('button');
@@ -352,9 +351,9 @@
     dots.forEach(function(d, k){ d.classList.toggle('on', k === i); });
   }
   function reset(){
-    if(reduce) return;
+    /* 3秒ごとに自動で送る（2026-11-29 ともみ指示）。動きを減らす設定の端末でも送るが、スライドの動きは一瞬で切り替わる（style.css の reduced-motion） */
     clearInterval(timer);
-    timer = setInterval(function(){ go(i + 1); }, 5000);
+    timer = setInterval(function(){ go(i + 1); }, 3000);
   }
   document.getElementById('kvNext').addEventListener('click', function(){ go(i + 1); reset(); });
   document.getElementById('kvPrev').addEventListener('click', function(){ go(i - 1); reset(); });

@@ -44,6 +44,16 @@ XR・VRChat・AI・リアル空間を横断する体験設計スタジオ「往�
 
 ### 個別実績（新しい順）
 
+#### 2026.11｜横須賀市｜メタスカ「DOBUITA PUMPKIN LIVE HOUSE」お披露目ライブ 企画・実施
+メタバースヨコスカ3周年記念企画として、新ワールド「DOBUITA PUMPKIN LIVE HOUSE」でお披露目ライブを開催しました。
+タグ: 自治体・観光XR、イベント、企画・プランニング、VRChat
+出典: https://prtimes.jp/main/html/rd/p/000000658.000128894.html
+
+#### 2026.10｜横須賀市｜メタバースヨコスカ「DOBUITA PUMPKIN LIVE HOUSE」企画・制作
+メタバースヨコスカ3周年記念企画の第1弾として、ドブ板通りのライブハウス「横須賀かぼちゃ屋」をモチーフにした3つ目のワールドを企画・制作しました。
+タグ: 自治体・観光XR、コンテンツ制作、企画・プランニング、VRChat
+出典: https://prtimes.jp/main/html/rd/p/000000658.000128894.html
+
 #### 2026.09｜大丸松坂屋百貨店 VRChat向けドレス「Lady Soirée Style」制作
 大丸松坂屋百貨店のVRChatアバター向けパーティードレスを制作し、2026年9月に発売しました。
 タグ: アバター・衣装制作、VRChat
@@ -124,10 +134,6 @@ PICOの新製品発表会「PICO Carnival - New Product Launch Event」をVRChat
 マクドナルド公式のVRChatワールド「バーチャルティロリワールド」「バーチャルポテト」を制作しました（電通より受注）。
 タグ: 企業プロモーション、コンテンツ制作、VRChat
 
-#### 2025.03｜トヨタ自動車｜トヨタ 社内向けLive2Dアバター制作
-トヨタ自動車の社内向けLive2Dアバターを制作しました（アルファサラボより受注）。
-タグ: アバター・衣装制作、企画・プランニング
-
 #### 2025.02｜横須賀市｜メタスカ バレンタイン／ホワイトデーライブ 企画・実施
 バレンタイン／ホワイトデー仕様のVRライブを2本立てで開催しました。
 タグ: 自治体・観光XR、イベント、企画・プランニング、VRChat
@@ -189,11 +195,6 @@ CGWORLD vol.313（2024年9月号）「VRChatの歩き方FAQ」特集の制作を
 SARUSHIMA WORLD特別会場で、TONEVOKのオーディオビジュアルライブ「a ten minute Dream」を開催。音とVR演出を同期させた10分間の公演です。
 タグ: 自治体・観光XR、イベント、企画・プランニング、VRChat
 出典: https://www.city.yokosuka.kanagawa.jp/2150/nagekomi/metayoko_tonevokamoka.html
-
-#### 2024.04｜横須賀市｜メタスカ AIアバター「えーあいそーだんいん」実証実験
-ChatGPTを活用したAIアバター「えーあいそーだんいん」による観光案内の実証実験を、DOBUITA&MIKASA WORLDで実施しました。
-タグ: 自治体・観光XR、VRChat
-出典: https://www.city.yokosuka.kanagawa.jp/2150/2024aisoudan.html
 
 #### 2024.03｜日産自動車「Heritage Cars & Safe Driving Studio」企画・制作
 時代を彩る名車とともに、交通安全に関する研究内容を体験できるメタバース上の撮影スタジオを制作しました。日産ワールドの中でも最も多くの来場があるワールドです。
@@ -337,37 +338,56 @@ VR・xRの歴史からビジネス動向までを図解で解説する書籍『�
 
 ## お知らせ・活動記録
 
+- 2026.11 ［WORKS］メタスカ「DOBUITA PUMPKIN LIVE HOUSE」お披露目ライブ 企画・実施
+- 2026.10 ［WORKS］メタバースヨコスカ「DOBUITA PUMPKIN LIVE HOUSE」企画・制作
+- 2026.09 ［WORKS］大丸松坂屋百貨店 VRChat向けドレス「Lady Soirée Style」制作
+- 2026.08 ［WORKS］恐竜LBE「VR恐竜」企画・制作
 - 2026.07 ［TOPICS］コーポレートサイトをリニューアルしました
+- 2026.05 ［WORKS］「超メタフェス2026」（秋葉原UDX）企業誘致・スタッフ対応
+- 2026.05 ［WORKS］東レ経営研究所 社内研修向け講演（バーチャルファッション）
+- 2026.02 ［MEDIA］CGWORLD vol.331「デジタルファッション制作ハンドブック2026」企画サポート
 - 2026.01 ［TOPICS］「TOKYO DIGICONX」出展（あしびかんぱにーと共同）
+- 2025.12 ［WORKS］メタスカ 2周年「DOBUITA DANCE PARTY」開催
 - 2025.12 ［TOPICS］公式カンファレンス「VRChat Japan Business Experience 2025」アドバイザー参画
+- 2025.10 ［WORKS］メタスカ3Dスカジャン 新アバター対応拡大
 - 2025.10 ［WORKS］メタバースヨコスカ 2周年記念イベント企画・実施
+- 2025.08 ［WORKS］PICO「PICO MOTION BEAT」DJ＆ダンスイベント企画・実施
+- 2025.07 ［WORKS］PICO「#ピコトモDAYS」ショートムービーPR企画・実施
+- 2025.07 ［WORKS］メタスカ「モンハンワイルズ」コラボ 3Dスカジャン制作
 - 2025.06 ［WORKS］KEK「筑波大学タンデム加速器施設 UTTAC」企画・制作
+- 2025.05 ［WORKS］「超メタフェス 〜VRC大交流会〜」企業誘致・スタッフ対応
 - 2025.05 ［WORKS］丸紅「WEAR GO LAND」ファッション3Dアイテム制作
 - 2025.04 ［WORKS］PICO 新製品プロモーション「PICO Carnival」企画・実施
-- 2025.03 ［WORKS］PICO「PICO MOTION BEAT」DJ＆ダンスイベント企画・実施
 - 2025.03 ［WORKS］マクドナルド「バーチャルティロリワールド」制作
+- 2025.02 ［WORKS］メタスカ バレンタイン／ホワイトデーライブ 企画・実施
 - 2025.01 ［WORKS］日産×BEAMS バーチャル「NISSAN CROSSING」コラボ企画・制作
 - 2024.12 ［TOPICS］メタバースヨコスカが「XR CREATIVE AWARD 2024」審査員特別賞を受賞
 - 2024.12 ［WORKS］イベント「VRC大交流会」（秋葉原UDX）PTCと共同主催
-- 2024.12 ［WORKS］京セラ「Kyocera Mobile World」企画・制作
 - 2024.11 ［WORKS］フューチャーショップ「FUTURE 20th SQUARE」リニューアル
 - 2024.10 ［WORKS］往来イベントワールド「Meetup Hub by Ourai Inc.」公開
+- 2024.09 ［WORKS］KEK「メタバース加速器博物館（MAM）玄関ホール」企画・制作
 - 2024.09 ［WORKS］往来ホームワールド「at Home Chill by Ourai Inc.」公開
 - 2024.09 ［WORKS］KEK「KEK教育加速器 展示室（KETA）」企画・制作
 - 2024.08 ［WORKS］京セラ「Kyocera World Portal」企画・制作
 - 2024.08 ［WORKS］京セラ「Kyocera Fine Ceramics World」企画・制作
 - 2024.08 ［MEDIA］CGWORLD「VRChatの歩き方FAQ」特集を制作担当
 - 2024.07 ［WORKS］メタスカ ToneVokライブ「a ten minute Dream」企画・実施
+- 2024.03 ［WORKS］日産自動車「Heritage Cars & Safe Driving Studio」企画・制作
+- 2024.02 ［WORKS］メタバースヨコスカ 猿島ワールド「みかさロボ」企画・制作
+- 2024.01 ［WORKS］京セラ「Kyocera Mobile World」企画・制作
 - 2023.12 ［WORKS］フューチャーショップ「FUTURE 20th SQUARE」ランタンワールドへ更新
 - 2023.12 ［WORKS］メタバースヨコスカ「SARUSHIMA WORLD」企画・制作
 - 2023.12 ［WORKS］日産自動車 創立90周年 VRChat 5ワールド 更新
 - 2023.11 ［WORKS］メタバースヨコスカ「METASUKA FES Vol.1」音楽フェス開催
-- 2023.11 ［WORKS］フューチャーショップ「FUTURE 20th SQUARE」リニューアル
+- 2023.11 ［WORKS］フューチャーショップ「FUTURE 20th SQUARE」企画・制作
 - 2023.10 ［WORKS］メタバースヨコスカ「DOBUITA&MIKASA WORLD」企画・制作
 - 2023.08 ［WORKS］N/S高「Virtual Aquarium 2023」3Dモデル最適化制作
 - 2023.07 ［WORKS］横須賀市メタバースプロジェクト ティザーサイト公開
 - 2023.07 ［MEDIA］白山市議会 産業建設常任委員会の視察を受け入れ、VRメタバース活用について講義しました（https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/011/122/r5_inspection_report_sangyokensetu.pdf）
 - 2023.06 ［WORKS］京セラ「Kyocera Laser World」制作
+- 2023.04 ［WORKS］「ホビージャパン駅前商店街」VRChatワールドリリース PR支援
+- 2023.04 ［WORKS］モスバーガー 「オカダ・カズチカ選手」コラボ企画・実施
+- 2023.03 ［WORKS］モスバーガー VRChatワールド 桜Ver.リニューアル
 - 2023.03 ［TOPICS］VRChat社と公式パートナー契約締結（国内3社目）
 - 2023.03 ［WORKS］エウレカスタジオ「Meteo Knock」企画・PR協力
 - 2023.01 ［WORKS］日産自動車「NISSAN EV & Clean Energy World」制作
